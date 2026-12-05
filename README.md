@@ -8,13 +8,13 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/elemental-template/d/monthly)](https://packagist.org/packages/sunnysideup/elemental-template)
 
 
-## Documentation
+## TL;DR
 
+Adds default elements to page types if there are none.
 
+You can set up inherited and non-inherited ones.
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/elemental-template/classes.xhtml)
+see `_config/elemental-template.yml.example` on how to set this up.
 
 
 ## Requirements
